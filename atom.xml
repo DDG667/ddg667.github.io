@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>CPlus&apos;s Blog</title>
+  <subtitle>There is nothing to do</subtitle>
+  <icon>https://namddg667.top/res/images/avatar.webp</icon>
+  <link href="https://namddg667.top/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://namddg667.top/"/>
+  <id>https://namddg667.top/</id>
+  <updated>2026-10-08T22:13:21+08:00</updated>
+  <author>
+    <name>CPlus</name>
+  </author>
+  <entry>
+    <title>Arch Linux 安装并破解 DaVinci Resolve Studio 21.1.1</title>
+    <link href="https://namddg667.top/2026/10/08/Davinci-Resolve-Studio-Linux-%E5%AE%89%E8%A3%85%E5%B9%B6%E7%A0%B4%E8%A7%A3/"/>
+    <id>https://namddg667.top/2026/10/08/Davinci-Resolve-Studio-Linux-%E5%AE%89%E8%A3%85%E5%B9%B6%E7%A0%B4%E8%A7%A3/</id>
+    <published>2026-10-08T22:13:21+08:00</published>
+    <updated>2026-10-08T22:13:21+08:00</updated>
+    <summary type="text">后期悲 剧情高考议论文，念念不忘三段式。 拍摄调光均「一流」，竖屏放大再裁切。 本文环境：Arch Linux (x86_64)、NVIDIA 显卡、AUR helper (paru)。 起因 学院办班级微电影大赛，负责后期。实觉 Kdenlive 之不足，转投 DaVinci Resolve…</summary>
+    <content type="text">后期悲 剧情高考议论文，念念不忘三段式。 拍摄调光均「一流」，竖屏放大再裁切。 本文环境：Arch Linux (x86_64)、NVIDIA 显卡、AUR helper (paru)。 起因 学院办班级微电影大赛，负责后期。实觉 Kdenlive 之不足，转投 DaVinci Resolve Studio（下称 DRS）。 愿 Kdenlive 越做越好；也希望哪天攒够预算，直接入正版 Studio 授权（2000 CNY+）。 一、安装 1.1 AUR 包选择 包名 说明 --- --- davinci-resolve-studio 上游原始归档 davinci-resolve-studio-aacfix 构建期注入 AAC 解码支持，推荐 davinci-resolve 免费版 BD（Blackmagic Design，DRS 背后的公司）给 Linux 版捆绑的 FFmpeg 库在</content>
+    <category term="Linux"/>
+    <category term="Arch Linux"/>
+    <category term="AUR"/>
+    <category term="Davinci"/>
+    <category term="剪辑"/>
+    <category term="破解"/>
+  </entry>
+  <entry>
+    <title>Linux连接JLU吉林大学有线网</title>
+    <link href="https://namddg667.top/2026/09/12/Linux%E8%BF%9E%E6%8E%A5JLU%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%E6%9C%89%E7%BA%BF%E7%BD%91/"/>
+    <id>https://namddg667.top/2026/09/12/Linux%E8%BF%9E%E6%8E%A5JLU%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6%E6%9C%89%E7%BA%BF%E7%BD%91/</id>
+    <published>2026-09-12T15:46:56+08:00</published>
+    <updated>2026-09-12T15:46:56+08:00</updated>
+    <summary type="text">前言 高考完也是来泥🐔了。军训期间折腾了一下校园网，发现 Linux 相关的资料并不多，而且泥🐔官网的 JLU Dr.COM 客户端根本用不了，搞了半天才吃上泥🐔校园有线网 100 MB/s 的速度。 本人的电脑环境是 Arch Linux + NetworkManager。 网线购买 泥…</summary>
+    <content type="text">前言 高考完也是来泥🐔了。军训期间折腾了一下校园网，发现 Linux 相关的资料并不多，而且泥🐔官网的 JLU Dr.COM 客户端根本用不了，搞了半天才吃上泥🐔校园有线网 100 MB/s 的速度。 本人的电脑环境是 Arch Linux + NetworkManager。 网线购买 泥🐔大学城二公寓的网口在门框上，非常高。我靠窗，买的 10 米绿联六类千兆网线（其实 8 米就够了，奈何京东 8 米比 10 米还贵，恼），不靠窗的室友买 5 米就够用。 开始配置 网络开户 你都用 Linux 了，开户这些应该就不用写了（懒） 物理 MAC 设置 首先找物理网卡地址，打开终端： ip a 我用的是笔记本电脑，输出如下： 1: lo: mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000 link/loopback</content>
+    <category term="JLU"/>
+    <category term="Linux"/>
+    <category term="网络"/>
+  </entry>
+  <entry>
+    <title>萌狐云服务器搭建博客命令整合</title>
+    <link href="https://namddg667.top/2026/08/14/%E5%93%86%E8%90%8C%E7%8B%90%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%90%AD%E5%BB%BA%E5%8D%9A%E5%AE%A2/"/>
+    <id>https://namddg667.top/2026/08/14/%E5%93%86%E8%90%8C%E7%8B%90%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%90%AD%E5%BB%BA%E5%8D%9A%E5%AE%A2/</id>
+    <published>2026-08-14T19:10:53+08:00</published>
+    <updated>2026-08-14T19:10:53+08:00</updated>
+    <summary type="text">本文为 Hexo + Butterfly 云服务器搭建视频的配套命令清单，按操作顺序整理，方便随时复制执行。 一、准备 Node.js 与 Hexo 环境 1. 安装 nvm curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.…</summary>
+    <content type="text">本文为 Hexo + Butterfly 云服务器搭建视频的配套命令清单，按操作顺序整理，方便随时复制执行。 一、准备 Node.js 与 Hexo 环境 1. 安装 nvm curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh bash 2. 安装 Node.js（附带 npm） nvm install --lts 3. 安装 Hexo CLI npm install hexo-cli -g 二、初始化并安装 Butterfly 主题 1. 创建个人博客目录 hexo init [你想要的博客名] 2. 切换到博客根目录 cd [你想要的博客名] 3. 安装依赖包 npm install 4. 安装 Butterfly 主题 npm install hexo-theme-butterfly 三、写</content>
+    <category term="Linux"/>
+    <category term="教程"/>
+    <category term="博客"/>
+    <category term="hexo"/>
+  </entry>
+  <entry>
+    <title>Arch Linux 使用 Lutris + DWProton 运行鸣潮 | Linux 游戏折腾记录</title>
+    <link href="https://namddg667.top/2026/08/13/Arch%20Linux%20%E4%BD%BF%E7%94%A8%20DWProton%20%E7%8E%A9%E9%B8%A3%E6%BD%AE%E6%8C%87%E5%8D%97/"/>
+    <id>https://namddg667.top/2026/08/13/Arch%20Linux%20%E4%BD%BF%E7%94%A8%20DWProton%20%E7%8E%A9%E9%B8%A3%E6%BD%AE%E6%8C%87%E5%8D%97/</id>
+    <published>2026-08-13T15:11:07+08:00</published>
+    <updated>2026-11-24T14:50:00+08:00</updated>
+    <summary type="text">本文基于实机环境核实与修订：Arch Linux (Wayland / Niri)、NVIDIA 显卡、Lutris 0.5.22、umu-launcher 1.4.3、DWProton 11.0-17（由 Dawn Winery 基于 Proton-CachyOS 维护，专门针对二游修复了反作…</summary>
+    <content type="text">本文基于实机环境核实与修订：Arch Linux (Wayland / Niri)、NVIDIA 显卡、Lutris 0.5.22、umu-launcher 1.4.3、DWProton 11.0-17（由 Dawn Winery 基于 Proton-CachyOS 维护，专门针对二游修复了反作弊、内嵌网页白屏与字体显示问题）。 目前在 Linux 下游玩《鸣潮》有两条主要路线，按需求二选一即可： Steam 版（仅限国际服）：《鸣潮》已上架 Steam（AppID 3513350），如果只玩国际服，直接在 Steam 右键游戏「属性 → 兼容性 → 强制使用特定兼容工具」选中 DWProton 即可，几乎开箱即用；若官方启动器内嵌页异常，可在 Steam 启动选项中通过命令行直接拉起 Client-Win64-Shipping.exe 并传入 -krqlv=hd -SkipSplash（</content>
+    <category term="Game"/>
+    <category term="Linux"/>
+    <category term="Wine"/>
+    <category term="proton"/>
+    <category term="鸣潮"/>
+    <category term="教程"/>
+  </entry>
+  <entry>
+    <title>Arch Linux 软件推荐</title>
+    <link href="https://namddg667.top/2026/02/19/Arch%20Linux%20%E8%BD%AF%E4%BB%B6%E6%8E%A8%E8%8D%90/"/>
+    <id>https://namddg667.top/2026/02/19/Arch%20Linux%20%E8%BD%AF%E4%BB%B6%E6%8E%A8%E8%8D%90/</id>
+    <published>2026-02-19T15:25:13+08:00</published>
+    <updated>2026-11-24T14:25:00+08:00</updated>
+    <summary type="text">清单基于博主本机（Arch Linux · Niri + Wayland · NVIDIA）当前实际安装并长期在用的软件整理，并已核对所属软件源：官方 extra / multilib 仓库包直接给出 pacman -S 命令，AUR / 第三方源（如 archlinuxcn、cachyos）统…</summary>
+    <content type="text">清单基于博主本机（Arch Linux · Niri + Wayland · NVIDIA）当前实际安装并长期在用的软件整理，并已核对所属软件源：官方 extra / multilib 仓库包直接给出 pacman -S 命令，AUR / 第三方源（如 archlinuxcn、cachyos）统一标注使用 paru -S。 🖥️ Wayland 桌面与日常组件 Niri 基于滚动视口的平铺 Wayland 合成器（Scrollable-Tiling），窗口顺着横向长条无限排布、切换焦点极快，配合 xwayland-satellite 可以无痛兼容旧版 X11 软件。 sudo pacman -S niri xwayland-satellite Waybar + Rofi + Dunst + Awww 轻量 Wayland 桌面四件套：Waybar 负责顶部状态栏，Rofi 做应用启动器与</content>
+    <category term="Arch Linux"/>
+    <category term="Linux"/>
+    <category term="软件推荐"/>
+  </entry>
+  <entry>
+    <title>人机日志</title>
+    <link href="https://namddg667.top/2026/02/18/%E4%BA%BA%E6%9C%BA%E6%97%A5%E5%BF%97/"/>
+    <id>https://namddg667.top/2026/02/18/%E4%BA%BA%E6%9C%BA%E6%97%A5%E5%BF%97/</id>
+    <published>2026-02-18T19:10:53+08:00</published>
+    <updated>2026-02-18T19:10:53+08:00</updated>
+    <summary type="text">世界已经改变，谁还在留恋？</summary>
+    <content type="text">世界已经改变，谁还在留恋？</content>
+    <category term="memory"/>
+  </entry>
+</feed>
